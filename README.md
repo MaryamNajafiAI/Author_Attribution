@@ -26,7 +26,7 @@ flowchart LR
 - Optional character-level input (`--use_char`) for spelling and morphology.
 
 An earlier variant with multilingual BERT / mT5 encoders in PyTorch Lightning is on the
-[`add_final_version`](https://github.com/MaryNJ1995/Author_Attribution/tree/add_final_version) branch.
+[`add_final_version`](https://github.com/MaryamNajafiAI/Author_Attribution/tree/add_final_version) branch.
 
 ## Training and evaluation
 
@@ -54,4 +54,4 @@ in [`src/author_attribution/config/config.py`](src/author_attribution/config/con
 
 ## License
 
-MIT. Built by [Maryam Najafi](https://marynj1995.github.io).
+MIT. Built by [Maryam Najafi](https://maryamnajafiai.github.io).
