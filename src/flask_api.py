@@ -27,4 +27,4 @@ def predict():
 
 if __name__ == "__main__":
     INS = TestModel()
-    APP.run(debug=True, host="0.0.0.0", port=8027, threaded=True)
+    APP.run(debug=False, host="0.0.0.0", port=8027, threaded=True)

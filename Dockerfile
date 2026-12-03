@@ -1,17 +1,10 @@
-
-From python:latest
-WORKDIR .
-COPY requirements.txt ./home/
-COPY src ./home/src/
-COPY data ./home/data/
-COPY models ./home/models/
-RUN /usr/local/bin/python -m pip install --default-timeout=1200 -i http://pypi.partdp.ir/root/pypi/+simple/ --trusted-host pypi.partdp.ir --upgrade pip
-RUN pip install --default-timeout=1200 -i http://pypi.partdp.ir/root/pypi/+simple/ --trusted-host pypi.partdp.ir -r ./home/requirements.txt
-#RUN apt-get update
-#RUN apt-get install nano
-CMD [ "python", "./home/src/app.py" ]
-
-
-
-
-
+# Inference worker (RabbitMQ RPC, see src/app.py). Build after training: the image
+# expects the trained model and vocabulary under models/ and data/.
+FROM python:3.9-slim
+WORKDIR /home
+COPY requirements.txt ./
+RUN pip install --no-cache-dir -r requirements.txt
+COPY src ./src/
+COPY data ./data/
+COPY models ./models/
+CMD ["python", "./src/app.py"]

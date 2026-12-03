@@ -1,12 +1,10 @@
-hazm ==0.7.0 
-matplotlib==3.3.3
+# Python 3.7-3.9 (torchtext.legacy is required)
 torch==1.10.0
-numpy==1.19.5
-scikit-learn==0.24.0
-pandas==1.2.0
 torchtext==0.11.0
-torchviz==0.0.1
-seaborn==0.11.1
-tabulate==0.8.7
-tqdm==4.51.0
+hazm==0.7.0
+numpy==1.19.5
+pandas==1.2.0
+scikit-learn==0.24.0
+matplotlib==3.3.3
+flask
 pika

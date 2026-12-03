@@ -148,13 +148,6 @@ class RunModel:
                            args.model_path + f"model_epoch{epoch + 1}_loss_"
                                              f"{valid_log_dict['loss']}.pt")
 
-            # save model when fscore in test data is increase
-            if test_log_dict["total_fscore"] > best_test_f_score:
-                best_test_f_score = test_log_dict["total_fscore"]
-                torch.save(model.state_dict(),
-                           args.model_path + f"model_epoch{epoch + 1}"
-                                             f"_fscore_{test_log_dict['total_fscore']}.pt")
-
             # show model result
             logging.info(f"Epoch: {epoch + 1:02} | Epoch Time: {epoch_mins}m {epoch_secs}s")
             model_result_log(train_log_dict, valid_log_dict, test_log_dict)
